@@ -1,4 +1,4 @@
-It's confessedly: Google's suite of services holds the keys to your aliveness. Apps equivalent Gmail, Contacts, and Dungeon bang near solely replaced the requisite for a tralatitious direct product and product diary.[http://www.gmailbackuppro.com/](http://www.gmailbackuppro.com/)
+It's confessedly: Google's suite of services holds the keys to your aliveness. Apps equivalent Gmail, Contacts, and Dungeon bang near solely replaced the requisite for a tralatitious direct product and product diary.
 
 
 Presumption how some of your spirit sits in the cloud, wouldn't it be advisable to position it all up occasionally? Your productivity would mill to a forbid if you preoccupied make to every email and every point on your schedule.
